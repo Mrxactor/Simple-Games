@@ -1,32 +1,44 @@
-# React + TypeScript + Vite
+# Simple-Games
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Ett enkelt klickspel byggt med React, TypeScript och Vite.
 
-Currently, two official plugins are available:
+## Teknik
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* React
+* TypeScript
+* Vite
+* Azure Static Web Apps
+* Git och GitHub
 
-## React Compiler
+## Spelet
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Spelaren klickar på en knapp för att få poäng.
 
-## Expanding the Oxlint configuration
+## Azure
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+Projektet är deployat till Azure Static Web Apps via SWA CLI.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+Azure-resursen har taggarna:
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+* `env`
+* `owner`
+* `course`
+* `type`
+
+En budget på 100 kr är skapad med varning vid 80 %.
+
+RBAC Contributor har gåtts igenom på Resource Group-nivå.
+
+## Vem gjorde vad
+
+Detta projekt genomfördes individuellt som övning.
+
+Jag gjorde:
+
+* React/Vite-projektet
+* Git och GitHub
+* Azure Static Web App
+* Deployment via CLI
+* Azure-taggar
+* Cost Budget / Alert
+* RBAC-genomgång
